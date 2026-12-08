@@ -149,3 +149,26 @@ public class Main
 		}
 	}
 }
+
+12.UNITS CALCULATION
+import java.util.*;
+public class Main{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int r;
+        if(a>=1 && a<=100){
+            r=a*10;
+        }
+        else if(a>=101 && a<=200){
+            r= ((a-100)*15)+(100*10);
+        }
+        else if(a>=201 && a<= 300){
+            r=(100*10)+(100*15)+((200-a)*20);
+        }
+        else {
+            r=(100*10)+(100*15)+(100*20)+((a-300)*25);
+        }
+        System.out.println(r);
+    }
+}
