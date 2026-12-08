@@ -28,3 +28,115 @@ public class Main
 		
 	}
 }
+4. PRINT ONLY THE 2 DIGITS AFTER POINT IN A FLOAT INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		float f=sc.nextFloat();
+		System.out.printf("%.2f",f);
+	}
+}
+5. GET CHAR INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    char ch = sc.next().charAt(0);
+		System.out.println(ch);
+	}
+}
+6. CHECK GIVEN NUMBER EQUAL TO ZERO OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args)
+	{
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		if(a==0)
+		{
+		    System.out.println("Equal");
+		}
+		else
+		{
+		    System.out.println("Not Equal");
+		}
+	}
+}
+7. GREATEST OF TWO NUMBERS
+import java.util.*;
+public class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        if(a>b){
+            System.out.println(a+" is greater");
+        }
+        else
+        {
+            System.out.println(b+" is greater");
+        }
+    }
+}
+8. CHECK WHETHER THE GIVEN INPUT IS POSITIVE, NEGATIVE OR ZERO
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int a = sc.nextInt();
+	    if(a>0){
+	        System.out.println("Positive");
+	    }
+	    else if(a<0){
+	        System.out.println("Negetive");
+	    }
+	    else{
+	        System.out.println("Zero");
+	    }
+	}
+}
+10. CHECK WHETHER THE GIVEN INPUT IS DIVISIBLE BY 3 AND 5
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		if(a%3==0){
+		    if(a%5==0){
+		        System.out.println("HiHello");
+		    }
+		    else{
+		    System.out.println("Hi");}
+		}
+		else if(a%5==0){
+		    System.out.println("Hello");
+		}
+		
+	}
+}
+11. CHECK IF THE GIVEN YEAR IS LEAP YEAR OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) 
+	{
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		if((a%400==0) || (a%4==0 && a%100 !=0))
+		{
+		    System.out.println("Leap Year");
+		}
+		else
+		{
+		    System.out.println("Not a Leap Year");
+		}
+	}
+}
