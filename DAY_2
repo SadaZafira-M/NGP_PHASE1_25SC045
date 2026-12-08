@@ -7,6 +7,7 @@ public class Main
     }
     
 }
+
 2. UNIT DIGIT
 import java.util.*;
 public class Main
@@ -17,6 +18,7 @@ public class Main
 		System.out.println(a%10);
 	}
 }
+
 3. GET FLOAT INPUT FROM USER AND PRINT IT
 import java.util.*;
 public class Main
@@ -28,6 +30,7 @@ public class Main
 		
 	}
 }
+
 4. PRINT ONLY THE 2 DIGITS AFTER POINT IN A FLOAT INPUT
 import java.util.*;
 public class Main
@@ -38,6 +41,7 @@ public class Main
 		System.out.printf("%.2f",f);
 	}
 }
+
 5. GET CHAR INPUT FROM USER AND PRINT IT
 import java.util.*;
 public class Main
@@ -48,6 +52,7 @@ public class Main
 		System.out.println(ch);
 	}
 }
+
 6. CHECK GIVEN NUMBER EQUAL TO ZERO OR NOT
 import java.util.*;
 public class Main
@@ -66,6 +71,7 @@ public class Main
 		}
 	}
 }
+
 7. GREATEST OF TWO NUMBERS
 import java.util.*;
 public class Main
@@ -84,6 +90,7 @@ public class Main
         }
     }
 }
+
 8. CHECK WHETHER THE GIVEN INPUT IS POSITIVE, NEGATIVE OR ZERO
 import java.util.*;
 public class Main
@@ -102,6 +109,7 @@ public class Main
 	    }
 	}
 }
+
 10. CHECK WHETHER THE GIVEN INPUT IS DIVISIBLE BY 3 AND 5
 import java.util.*;
 public class Main
@@ -122,6 +130,7 @@ public class Main
 		
 	}
 }
+
 11. CHECK IF THE GIVEN YEAR IS LEAP YEAR OR NOT
 import java.util.*;
 public class Main
