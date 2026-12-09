@@ -149,3 +149,36 @@ public class Main
 		}
 	}
 }
+
+9.FINDING NUMBER OF DIGITS IN THE INPUT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c = 0;
+		while(n>0){
+		    n = n/10;
+		    c++;
+		}
+		System.out.println(c);
+	}
+}
+
+10.SUM OF DIGITS IN A GIVEN NUMBER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c = 0;
+		while(n>0){
+		    c= c+ (n%10);
+		    n = n/10;
+		}
+		System.out.println(c);
+	}
+}
+
