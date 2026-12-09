@@ -75,3 +75,17 @@ public class Main
 		}
 	}
 }
+
+4.GETTING STARTING AND ENDING RANGE FROM USER AND PRINTING THE NUMBERS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int m = sc.nextInt();
+		for(int i = n; i<=m;i++){
+		    System.out.println(i);
+		}
+	}
+}
