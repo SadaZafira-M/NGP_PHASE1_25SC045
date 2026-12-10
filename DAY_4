@@ -108,3 +108,28 @@ public class Main
 		}
 	}
 }
+
+                                                                             PATTERNS
+6.BASE 1 & 3
+    *****
+   *****
+  *****
+ *****
+*****
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int r=0;r<n;r++,System.out.println()){
+		    for(int c=0;c<n-r-1;c++)
+		        System.out.print(" ");
+		    for(int c=0;c<n;c++)
+		        System.out.print("*");
+		}
+	}
+}
+
+7.
