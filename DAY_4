@@ -61,3 +61,26 @@ public class Main
 		}
 	}
 }
+
+4.PALINDROME OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int m=n;
+		int c = 0;
+		while(n>0){
+		    int r = n%10;
+		    c=(c*10)+r;
+		    n=n/10;
+		}
+		if(c==m){
+		    System.out.print("PALINDROME");
+		}
+		else{
+		    System.out.println("NOT PALINDROME");
+		}
+	}
+}
