@@ -39,3 +39,25 @@ public class Main
 		}
 	}
 }
+
+3.TO FIND THE PRIME NUMBERS BETWEEN THE GIVEN RANGE(TCS SPECFIC QUESTION)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int s = sc.nextInt();
+		int e = sc.nextInt();
+		for(int i=s;i<=e;i++){
+		    int c = 0;
+		    for( int j =1;j<=e;j++){
+		        if(i%j==0){
+		            c++;
+		        }
+		    }
+		    if(c==2){
+		        System.out.print(i+" ");
+		    }
+		}
+	}
+}
