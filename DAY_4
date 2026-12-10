@@ -84,3 +84,27 @@ public class Main
 		}
 	}
 }
+
+5.ARMSTRONG NUMBER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int m =n;
+		int c = 0;
+		while(n>0){
+		    int r = n%10;
+		    int s=(r*r*r);
+		    c=c+s;
+		    n=n/10;
+		}
+		if(m==c){
+		    System.out.print("AMSTROMG");
+		}
+		else{
+		    System.out.print("Not AMSTRONG");
+		}
+	}
+}
