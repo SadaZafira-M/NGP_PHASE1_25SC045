@@ -117,6 +117,7 @@ Syntax:
 datatype arrayname[]=new datatype[];
 
 5.GET ARRAY INPUT FROM USER AND DISPLAY IT
+
 import java.util.*;
 public class Main
 {
@@ -132,4 +133,165 @@ public class Main
 	}
 }
 
-  
+6.SUM OF ARRAY
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		for(int i =0;i<n;i++){
+		    arr[i]=sc.nextInt();
+		}
+		int c=0;
+		for(int i =0;i<n;i++){
+		    c=c+arr[i];
+		}
+		System.out.print(c);
+	}
+}
+
+7.ODD AND EVEN COUNT IN AN ARRAY
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[]=new int[n];
+		int od=0;
+		int ev=0;
+		for(int i =0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		for(int i =0;i<n;i++){
+		    if(a[i]%2==0)
+		        od++;
+		    else
+		        ev++;
+		}
+		System.out.println("ODD COUNT : "+od);
+		System.out.println("EVEN COUNT : "+ev);
+	}
+}
+
+8.SWAPPING OF NUMBERS XOR
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("ENTER a VALUE:");
+		int a = sc.nextInt();
+		System.out.println("ENTER b VALUE:");
+		int b = sc.nextInt();
+		a=a^b;
+		b=a^b;
+		a=a^b;
+		System.out.println("a = "+a+" "+"b = "+b);
+	}
+}
+
+9.REVERSING A ARRAY
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[]=new int[n];
+		
+		for(int i =0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		for(int i=n-1;i>=0;i--){
+		    System.out.print(a[i]+" ");
+		}
+	}
+}
+
+10.FINDING THE AVERAGE OF MULTIPLES OF 2&3
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[]=new int[n];
+		int s=0;
+		int c=0;
+		
+		for(int i =0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		for(int i=0;i<n;i++){
+		    if(a[i]%2==0 && a[i]%3==0){
+		        c++;
+		        s=s+a[i];
+		    }
+		}
+		int avg=s/c;
+		System.out.println(avg);
+	}
+}
+
+11.SWAPPING USING TEMP VARIABLE
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[]=new int[n];
+		int s=0;
+		int e=n-1;
+		for(int i =0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		while(s<e){
+		    int temp =a[s];
+		    a[s]=a[e];
+		    a[e]=temp;
+		    s++;
+		    e--;
+		}
+		for(int i =0;i<n;i++){
+		    System.out.println(a[i]);
+		}
+	}
+}
+
+12.LINEAR SEARCH 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[]=new int[n];
+		int c =0;
+		for(int i =0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		int f =sc.nextInt();
+		for(int i=0;i<n;i++){
+		    if(a[i]==f){
+		        c++;
+		        break;
+		    }
+		}
+		if(c==1)
+		    System.out.println("FOUND");
+		else
+		    System.out.print("NOT FOUND");
+	}
+}
+
