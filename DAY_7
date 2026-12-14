@@ -212,4 +212,54 @@ public class Main
 	}
 }
 
-13.
+13.APPENDING A STRING IN STRINGBUILDER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		String s1=sc.nextLine();
+		StringBuilder obj =new StringBuilder();
+		obj.append(s);
+		obj.append(" "+s1);
+		System.out.print(obj);
+		
+	}
+}
+
+14.TO DELETE A PART OF A STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int st=sc.nextInt();
+		int e=sc.nextInt();
+		StringBuilder obj =new StringBuilder();
+		obj.append(s);
+		obj.delete(st,e);
+		System.out.print(obj);
+		
+	}
+}
+
+15.TO REMOVE A CHAR AT A INDEX
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int st=sc.nextInt();
+		StringBuilder obj =new StringBuilder();
+		obj.append(s);
+		obj.deleteCharAt(st);
+		System.out.print(obj);
+		
+	}
+}
