@@ -1,1 +1,25 @@
-1.
+1.TO GET A STRING INPUT AND PRINT IT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		System.out.println(s);
+	}
+}
+
+2.COUNT THE NUMBER OF CHAR IN SRTING WITHOUT IN BUILT METHODS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int c=0;
+		for(char ch:s.toCharArray())
+		    c++;
+		System.out.println(c);
+	}
+}
+
