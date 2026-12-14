@@ -1,4 +1,4 @@
-1.TO GET A STRING INPUT AND PRINT IT
+1.GET A STRING INPUT AND PRINT IT
 import java.util.*;
 public class Main
 {
