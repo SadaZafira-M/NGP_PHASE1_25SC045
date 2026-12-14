@@ -23,3 +23,20 @@ public class Main
 	}
 }
 
+3.TO COUNT THE NUMBER OF WORDS IN A STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int c=0;
+		for(char ch:s.toCharArray()){
+		    if(ch==' ')   
+		        c++;
+		}
+		System.out.println("No of Words "+ (c+1));
+	}
+}
+
+4.
