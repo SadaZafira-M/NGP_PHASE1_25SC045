@@ -63,3 +63,61 @@ public class Main
 		}
 	}
 }
+
+3.SELECTION SORT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int n =sc.nextInt();
+		int a[]=new int[n];
+		for(int j=0; j<n; j++) {
+			a[j] =sc.nextInt();
+		}
+		int temp;
+	
+		for(int i =0; i<n; i++) {
+		    int m=i;
+			for(int j=i+1; j<n; j++) {
+				if(a[m]>a[j]) {
+					m=j;
+				}
+			}
+			temp=a[i];
+			a[i]=a[m];
+			a[m]=temp;
+		}
+		for(int k=0; k<n; k++) {
+			System.out.print(a[k]+" ");
+		}
+	}
+}
+
+4.INSERTION SORT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int n =sc.nextInt();
+		int a[]=new int[n];
+		for(int j=0; j<n; j++) {
+			a[j] =sc.nextInt();
+		}
+		for(int i=1;i<n;i++){
+		    int k=a[i];
+		    int j=i-1;
+		    while(j>=0 &&a[j]>k){
+		        a[j+1]=a[j];
+		        j--;
+		    }
+		    a[j+1]=k;
+		}
+		for(int k=0; k<n; k++) 
+			System.out.print(a[k]+" ");
+		
+	}
+}
