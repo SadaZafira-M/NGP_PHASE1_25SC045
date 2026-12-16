@@ -175,3 +175,52 @@ OUTPUT:
 3
 SQUARE OF THE NUMBER = 9
 CUBE OF THE NUMBER = 27
+
+8.PERFECT SQUARE[USING TYPE 1]
+import java.util.*;
+public class Main
+{
+    static void ps(){
+        Scanner sc =new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i==n){
+                System.out.print("perfect square");
+                x=1;
+            }
+        }
+        if(x==0)
+            System.out.print("not a perfect square");
+        
+    }
+	public static void main(String[] args) {
+		ps();
+	}
+}
+
+9.PERFECT CUBE[USING TYPE 2]
+
+import java.util.*;
+public class Main
+{
+    static void ps(int n){
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i*i==n){
+                System.out.print("perfect cube");
+                x=1;
+            }
+        }
+        if(x==0)
+            System.out.print("not a perfect cube");
+        
+    }
+	public static void main(String[] args) {
+	    Scanner sc =new Scanner(System.in);
+        int n=sc.nextInt();
+		ps(n);
+	}
+}
+
+10.
