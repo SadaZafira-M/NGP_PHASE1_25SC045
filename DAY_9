@@ -89,23 +89,25 @@ OUTPUT:
 
 5.AREA OF A RECTANGLE USING CONSTRUCTOR
 import java.util.*;
-
 class Main
 {
     int l;
     int b;
-    
     Main(int len,int bre){
         this.l=len;
         this.b=bre;
-        System.out.println("AREA OF A RECTANGLE = "+(l*b));
+        
     }
-   
+    void display(){
+        int s1=l*b;
+        System.out.println("AREA OF A RECTANGLE = "+s1);
+    }
 	public static void main(String[] args) {
 	    Scanner sc = new Scanner(System.in);
 		int len=sc.nextInt();
 		int bre=sc.nextInt();
 		Main obj =new Main(len,bre);
+		obj.display();
 	
 	}
 }
@@ -116,7 +118,6 @@ AREA OF A RECTANGLE = 200
 
 6.
 import java.util.*;
-
 class Main
 {
     int p;
@@ -143,3 +144,34 @@ class Main
 	
 	}
 }
+OUTPUT:
+10000 5 26
+SIMPLE INTREST = 13000
+
+
+7.SQUARE AND CUBE OF THE GIVEN NUMBER USING CONSTRUCTER
+
+import java.util.*;
+class Main
+{
+    int N;
+    Main(int n){
+        this.N=n;
+    }
+    void display(){
+        int s1=(N*N);
+        int s2=(N*N*N);
+        System.out.println("SQUARE OF THE NUMBER = "+s1);
+        System.out.println("CUBE OF THE NUMBER = "+s2);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		int n=sc.nextInt();
+		Main obj =new Main(n);
+		obj.display();
+	}
+}
+OUTPUT:
+3
+SQUARE OF THE NUMBER = 9
+CUBE OF THE NUMBER = 27
