@@ -34,6 +34,7 @@ public class Main
 		}
 	}
 }
+                                                          SORTING
 
 2.BUBBLE SORT
 
@@ -121,3 +122,4 @@ public class Main
 		
 	}
 }
+
