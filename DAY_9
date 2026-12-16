@@ -12,3 +12,134 @@ class Main
 		System.out.println("main method");
 	}
 }
+
+2.DEFAULT VALUES IN CONSTRUCTORS
+
+import java.util.*;
+class Main
+{
+    int roll;
+    String name;
+    Main(){
+        System.out.println(roll+" "+name);                    OUTPUT: 0 null
+    }
+	public static void main(String[] args) {
+	    Main obj =new Main();
+		
+	}
+}
+
+3.PARAMETARIZED CONSTRUCTORS
+
+import java.util.*;
+class Main
+{
+    int r;
+    String n;
+    
+    Main(int roll,String name){
+        this.r=roll;
+        this.n=name;
+        System.out.println("roll no: "+r+" name : "+n);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		int roll=sc.nextInt();
+		String name=sc.nextLine();
+		Main obj =new Main(roll,name);
+	}
+}
+
+OUTPUT:
+23 sada
+roll no: 23 name :  sada
+
+4.COPY CONSTRUCTOR
+
+import java.util.*;
+class Main
+{
+    int r;
+    String n;
+    
+    Main(int roll,String name){
+        this.r=roll;
+        this.n=name;
+    }
+    Main(Main obj1){
+        obj1.r=27;
+        obj1.n="sada";
+    }
+    void display(){
+        System.out.println(r+" "+n);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		int roll=sc.nextInt();
+		String name=sc.nextLine();
+		Main obj =new Main(roll,name);
+		Main obj1 =new Main(obj);
+		obj.display();
+	}
+}
+
+OUTPUT:
+22 hee
+27 sada
+
+5.AREA OF A RECTANGLE USING CONSTRUCTOR
+import java.util.*;
+
+class Main
+{
+    int l;
+    int b;
+    
+    Main(int len,int bre){
+        this.l=len;
+        this.b=bre;
+        System.out.println("AREA OF A RECTANGLE = "+(l*b));
+    }
+   
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		int len=sc.nextInt();
+		int bre=sc.nextInt();
+		Main obj =new Main(len,bre);
+	
+	}
+}
+OUTPUT:
+10
+20
+AREA OF A RECTANGLE = 200
+
+6.
+import java.util.*;
+
+class Main
+{
+    int p;
+    int t;
+    int r;
+    
+    Main(int P,int T,int R){
+        this.t=P;
+        this.p=T;
+        this.r=R; 
+    }
+    void display(){
+        int s1=(p*t*r)/100;
+        System.out.println("SIMPLE INTREST = "+s1);
+    }
+   
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		int P=sc.nextInt();
+		int T=sc.nextInt();
+		int R=sc.nextInt();
+		Main obj =new Main(P,T,R);
+		obj.display();
+	
+	}
+}
