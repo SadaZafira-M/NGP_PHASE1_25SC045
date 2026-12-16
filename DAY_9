@@ -1,0 +1,14 @@
+1.DEFAULT CONSTRUCTORS
+
+import java.util.*;
+class Main
+{
+    Main(){
+        System.out.println("constructors");
+    }
+	public static void main(String[] args) 
+{
+	  Main obj =new Main();
+		System.out.println("main method");
+	}
+}
