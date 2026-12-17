@@ -1,0 +1,20 @@
+1.SINGLE INHERITANCE
+import java.util.*;
+class GF{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("gold");
+    }
+}class Main{
+	public static void main(String[] args) {
+		Father f= new Father();
+		GF g= new GF();
+		f.gen1();
+		f.gen2();
+		g.gen1();
+	}
+}
