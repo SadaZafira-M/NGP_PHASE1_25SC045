@@ -319,4 +319,56 @@ Radius:
 55
 AREA OF CIRCLE: 9498.500000000002
 
+7.INTERFACE:
+
+import java.util.*;
+interface Camera{
+    void photo();
+}
+interface Music{
+    void playsongs();
+}
+class Vivo implements Camera,Music{
+    public void photo(){
+        System.out.println("clarity is good");
+    }
+    public void playsongs(){
+        System.out.println("sound is clear without");
+    }
+}
+class Main
+{
+	public static void main(String[] args) {
+		Vivo ob=new Vivo();
+		ob.photo();
+		ob.playsongs();
+	}
+}
+
+8.ABSTRACTION:
+import java.util.*;
+abstract class Vehicle{
+    abstract void start();
+}
+class Car extends Vehicle{
+    void start(){
+        System.out.println("car starts by using key");
+    }
+}
+class Bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts by using selfstart");
+    }
+}
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Car obj=new Car();
+		obj.start();
+		Bike ob=new Bike();
+		ob.start();
+		
+	}
+}
 
