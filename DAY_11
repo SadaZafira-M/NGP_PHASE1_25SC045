@@ -183,3 +183,140 @@ ENTER M4:
 STUDENT NAME: SADA
 REGISTER NUMBER: 45
 TOTAL: 397
+
+5.METHOD OVERRIDING CONCEPT
+
+import java.util.*;
+class Payment
+{
+    void pay(){
+        System.out.println(" PAYMENT SHOULD BE PROCESSED BY BANK ");
+    }
+}
+class gpay extends Payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class credit extends Payment{
+    void pay(){
+    System.out.println("number &expri date required");
+    }
+}
+class Main
+{
+	public static void main(String[] args) {
+		Payment g=new gpay(); //parent obj = new childclass();[method overriding]
+		g.pay();
+		Payment c=new credit();//parent obj = new childclass();[method overriding]
+		c.pay();
+	}
+}
+
+OUTPUT:
+pin is required
+number &expri date required
+
+6.QUESTION
+A software development company is developing a Shape Area Calculation System for an educational application. 
+The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+ANSWER:
+import java.util.*;
+class Shape{
+    void calculateArea(){
+        System.out.println("AREA OF SHAPES");
+    }
+}
+class circle extends Shape{
+    double radius;
+    circle(double radius){
+        this.radius=radius;
+    }
+    void calculateArea(){
+        double a=3.14*radius*radius;
+        System.out.println("AREA OF CIRCLE: "+a);
+    }
+}
+class rectangle extends Shape{
+    double length;
+    double breadth;
+    rectangle(double length,double breadth){
+        this.length=length;
+        this.breadth=breadth;
+    }
+    void calculateArea(){
+        double a=length*breadth;
+        System.out.println("AREA OF RECTANGLE: "+a);
+    }
+}
+class triangle extends Shape{
+    double base;
+    double height;
+    triangle(double base,double height){
+        this.base=base;
+        this.height=height;
+    }
+    void calculateArea(){
+        double a=base*height;
+        System.out.println("AREA OF TRIANGLE: "+a);
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("ENTER SHAPE: ");
+		String s=sc.nextLine();
+		if(s.equals("rectangle")){
+		    System.out.println("Length: ");
+		    double length=sc.nextDouble();
+		    System.out.println("Breadth: ");
+		    double breadth=sc.nextDouble();
+		    Shape obj = new rectangle(length,breadth);
+		    obj.calculateArea();
+		}
+		else if(s.equals("triangle")){
+		    System.out.println("Base: ");
+		    double base=sc.nextDouble();
+		    System.out.println("Height: ");
+		    double height=sc.nextDouble();
+		    Shape obj = new triangle(base,height);
+		    obj.calculateArea();
+		}
+		else if(s.equals("circle")){
+		    System.out.println("Radius: ");
+		    double radius=sc.nextDouble();
+		    Shape obj = new circle(radius);
+		    obj.calculateArea();
+		}
+		
+	}
+}
+
+OUTPUT:
+ENTER SHAPE: 
+circle
+Radius: 
+55
+AREA OF CIRCLE: 9498.500000000002
+
+
