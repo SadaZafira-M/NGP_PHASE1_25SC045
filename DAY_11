@@ -75,4 +75,111 @@ class Main
 }
 
 
+4.QUESTION:
+You are asked to develop a Java application using the concept of Method Overloading.
 
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+ANSWER:
+import java.util.*;
+class Student
+{
+    String name;
+    int reg;
+    Student(String name,int reg){
+        this.name=name;
+        this.reg=reg;
+        System.out.println("STUDENT NAME: "+name);
+        System.out.println("REGISTER NUMBER: "+reg);
+    }
+    void calculateTotal(int m1, int m2){
+        System.out.println("TOTAL: "+(m1+m2));
+    }
+    void calculateTotal(int m1, int m2, int m3){
+         System.out.println("TOTAL: "+(m1+m2+m3));
+    }
+    void calculateTotal(int m1, int m2, int m3, int m4){
+         System.out.println("TOTAL: "+(m1+m2+m3+m4));
+    }
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("ENTER NAME: ");
+		String name=sc.nextLine();
+		System.out.println("ENTER REGISTER NUMBER: ");
+		int reg=sc.nextInt();
+		System.out.println("ENTER NO.OF SUBJECTS: ");
+		int n=sc.nextInt();
+		
+		if(n==2){
+		    System.out.println("ENTER M1: ");
+		    int m1=sc.nextInt();
+		    System.out.println("ENTER M2: ");
+		    int m2=sc.nextInt();
+		    Student obj =new Student(name,reg);
+		    obj.calculateTotal(m1,m2);
+		}
+		else if(n==3){
+		    System.out.println("ENTER M1: ");
+		    int m1=sc.nextInt();
+		    System.out.println("ENTER M2: ");
+		    int m2=sc.nextInt();
+		    System.out.println("ENTER M3: ");
+		    int m3=sc.nextInt();
+		    Student obj =new Student(name,reg);
+		    obj.calculateTotal(m1,m2,m3);
+		}
+		else if(n==4){
+		    System.out.println("ENTER M1: ");
+		    int m1=sc.nextInt();
+		    System.out.println("ENTER M2: ");
+		    int m2=sc.nextInt();
+		    System.out.println("ENTER M3: ");
+		    int m3=sc.nextInt();
+		    System.out.println("ENTER M4: ");
+		    int m4=sc.nextInt();
+		    Student obj =new Student(name,reg);
+		    obj.calculateTotal(m1,m2,m3,m4);
+		}
+		else{
+		    System.out.println("invalid input");
+		}
+	}
+}
+
+OUTPUT:
+ENTER NAME: 
+SADA
+ENTER REGISTER NUMBER: 
+45
+ENTER NO.OF SUBJECTS: 
+4
+ENTER M1: 
+99
+ENTER M2: 
+100
+ENTER M3: 
+99
+ENTER M4: 
+99
+STUDENT NAME: SADA
+REGISTER NUMBER: 45
+TOTAL: 397
