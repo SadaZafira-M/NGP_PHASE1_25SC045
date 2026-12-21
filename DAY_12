@@ -1,1 +1,140 @@
+COLLCTIONS:
 
+1.ARRAYLIST
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add("hello");
+	    obj.add('a');
+	    obj.add(12.44);
+	    System.out.print(obj);
+	}
+}
+OUTPUT:
+[10, 20, hello, a, 12.44]
+
+2.ARRAYLIST INPUT FROM USER(SPECFIC DATATYPE)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    for(int i=0;i<n;i++){
+	        obj.add(sc.nextInt());
+	    }
+	    System.out.print(obj);
+	}
+}
+OUTPUT:
+5                    // no.of inputs
+4 7 2 0 3            // inputs
+[4, 7, 2, 0, 3]      // output
+
+3.TO GET INPUT OF SPECFIC DATA TYPE USING GENRIC FUNCTION
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList<Integer> obj=new ArrayList<Integer>();                 // SPECFICING TO GET ONLY INTEGER INPUT
+	    obj.add("hello");
+	    obj.add(1);
+	    obj.add(2);
+	    obj.add(3.4);
+	    obj.add(6);
+	    System.out.print(obj);
+	}
+}
+OUTPUT:
+Main.java:6: error: incompatible types: String cannot be converted to Integer
+	    obj.add("hello");
+	            ^
+Main.java:9: error: incompatible types: double cannot be converted to Integer
+	    obj.add(3.4);
+	            ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+2 errors
+
+4.ADDING AN ELEMENT TO A SPECFIC INDEX
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    for(int i=0;i<n;i++){
+	        obj.add(sc.nextInt());
+	    }
+	    System.out.println(obj);
+	    obj.add(1,99);  //(index,value);
+	    System.out.print(obj);
+	}
+}
+OUTPUT:
+5
+1 2 3 4 5
+[1, 2, 3, 4, 5]                  //before adding
+[1, 99, 2, 3, 4, 5]              // after adding (elements wont be REMOVED instead MOVED)
+
+5.USING GET METHOD
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    for(int i=0;i<n;i++){
+	        obj.add(sc.nextInt());
+	    }
+	    System.out.println(obj);
+	    System.out.println(obj.get(3));    <----
+	    obj.add(1,99);  //(index,value);
+	    System.out.println(obj);
+	    System.out.print(obj.get(3));       <-----
+    }
+}
+OUTPUT:
+4
+24 43 55 22
+[24, 43, 55, 22]
+22                          --> index 3
+[24, 99, 43, 55, 22]         --> No data is removed
+55                          --> index 3
+
+6.USING SET(REMOVES THE INDEX VALUE AND ADDS THE NEW VALUE)
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    for(int i=0;i<n;i++){
+	        obj.add(sc.nextInt());
+	    }
+	    System.out.println(obj);
+	    obj.add(1,99);                               //(index,value);(do not replace)
+	    System.out.println(obj);
+	    System.out.println(obj.get(1));
+	    obj.set(1,100);                                   //set-->replaces the element in position 1;
+	    System.out.println(obj);
+	    System.out.print(obj.get(1));
+    }
+}
+OUTPUT:
+3
+11 22 33
+[11, 22, 33]
+[11, 99, 22, 33]
+99               ----> IN INDEX 1
+[11, 100, 22, 33]
+100                  ---->IN INDEX 1 AFTER USING "SET"
+
+7.
