@@ -214,6 +214,160 @@ OUTPUT:
 1 10 2 4 10  
 1
 4
+
+10. QUESTION:
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+
+ANSWER:
+import java.util.*;
+public class Student
+{
+	public static void main(String[] args) {
+		ArrayList<Integer> obj = new ArrayList();
+		Scanner sc=new Scanner(System.in);
+		int n = sc.nextInt();
+		System.out.println("Enter "+n+" Subject Marks: ");
+		int t=0;
+		int s;
+		for(int i=0;i<n;i++){
+		    obj.add(sc.nextInt());
+		}
+		for(int m:obj){
+		    t=t+m;
+		}
+		double a=t/n;
+		System.out.println(obj);
+		System.out.println("Total Marks: "+t);
+		System.out.println("Average Marks: "+a);
+		
+	}
+}
+
+OUTPUT:
+5
+Enter 5 Subject Marks: 
+77 88 99 100 100
+[77, 88, 99, 100, 100]
+Total Marks: 464
+Average Marks: 92.0
+
+12.QUESTION:
+Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. 
+The application should collect the prices of 5 products and calculate the total amount,
+discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+500
+1200
+800
+1500
+1000
+Total Amount: Rs. 5000
+Discount: 20%
+Discount Amount: Rs. 1000
+Final Bill Amount: Rs. 4000
+
+ANSWER:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		ArrayList<Integer> obj = new ArrayList();
+		Scanner sc=new Scanner(System.in);
+		int n = sc.nextInt();
+		System.out.println("Enter "+n+" Product Prices: ");
+		int t=0;
+		int s;
+		for(int i=0;i<n;i++){
+		    obj.add(sc.nextInt());
+		}
+		for(int m:obj){
+		    t=t+m;
+		}
+		int dis=0;
+		int f=0;
+		System.out.println(obj);
+		System.out.println("Total Amount: "+t);
+		if(t>1 &&t<1000){
+		    System.out.println("No Discount");
+		    f=t;
+		}
+		else if(t>=1000 && t<3000){
+		    System.out.println("Discount: 10%");
+		    dis=(10*t)/100;
+		    f=t-dis;
+		}
+		else if(t>=3000 && t<5000){
+		    System.out.println("Discount: 15%");
+		    dis=(15*t)/100;
+		    f=t-dis;
+		}
+		else if(t>=5000){
+		    System.out.println("Discount: 20%");
+		    dis=(20*t)/100;
+		    f=t-dis;
+		}
+		else{
+		    System.out.print("i");
+		}
+		System.out.println("Discount Amount: Rs. "+dis);
+		System.out.println("Final Bill Amount: Rs. "+f);
+	}
+}
+
+OUTPUT:
+5
+Enter 5 Product Prices: 
+500 1200 800 1500 1000
+[500, 1200, 800, 1500, 1000]
+Total Amount: 5000
+Discount: 20%
+Discount Amount: Rs. 1000
+Final Bill Amount: Rs. 4000
+
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 LINKED LIST CONCEPTS:-
@@ -300,7 +454,7 @@ Checks whether list is empty.
 obj.isEmpty();
 
 ************************************************************************************************
-10. all functions in linkedlist
+12. all functions in linkedlist
 
 import java.util.*;
 public class Main
@@ -367,4 +521,3 @@ false   ->contains()
 []  ->clear()
 true  ->isEmpty()
 
-11.
