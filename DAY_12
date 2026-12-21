@@ -521,3 +521,156 @@ false                         ->contains()
 []                         ->clear()
 true                       ->isEmpty()
 
+
+13.VECTOR ALL FUNCTIONS:
+
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        Vector<Integer> obj = new Vector<>();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.println(obj);
+
+        // 2. addElement()
+        System.out.println("addElement(value)-->Enter Element to add: ");
+        int a=sc.nextInt();
+        obj.addElement(a);
+        System.out.println(obj);
+
+        // 3. add(index, element)
+        System.out.println("add(index,value)-->Enter Element index and value:");
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        obj.add(b, c);
+        System.out.println(obj);
+
+        // 4. get()
+        System.out.println("get()-->Enter index to get a element");
+        int d=sc.nextInt();
+        System.out.println(obj.get(d));
+
+        // 5. firstElement()
+        System.out.println("firstElement()");
+        System.out.println(obj.firstElement());
+
+        // 6. lastElement()
+        System.out.println("lastElement()");
+        System.out.println(obj.lastElement());
+
+        // 7. set()
+        System.out.println("set(index,value)-->Enter index and value to set:");
+        int e=sc.nextInt();
+        int f=sc.nextInt();
+        obj.set(e,f);
+        System.out.println(obj);
+
+        // 8. remove()
+        System.out.println("remove()-->Enter index to remove an element:");
+        int g=sc.nextInt();
+        obj.remove(g);
+        System.out.println(obj);
+
+        // 9. removeElement()
+        System.out.println("removeElement()-->Enter Element to remove:");
+        int h=sc.nextInt();
+        obj.removeElement(h);
+        System.out.println(obj);
+
+        // 10. removeElementAt()
+        System.out.println("removeElementAt()-->Enter index to remove a element:");
+        int i=sc.nextInt();
+        obj.removeElementAt(i);
+        System.out.println(obj);
+
+        // 11. contains()
+        System.out.println("contains()-->Enter Element to check present or not:");
+        int j=sc.nextInt();
+        System.out.println(obj.contains(j));
+
+        // 12. size()
+        System.out.println("size()");
+        System.out.println(obj.size());
+
+        // 13. capacity()
+        System.out.println("capacity()-->");
+        System.out.println(obj.capacity());
+
+        // 14. indexOf()
+        System.out.println("indexOf()-->Enter Element to find the index:");
+        int k=sc.nextInt();
+        System.out.println(obj.indexOf(k));
+
+        // 15. lastIndexOf()
+        System.out.println("lastIndexOf()-->Enter Element to find the last index:");
+        int l=sc.nextInt();
+        System.out.println(obj.lastIndexOf(l));
+
+        // 16. clear()
+        System.out.println("clear()");
+        obj.clear();
+        System.out.println(obj);
+
+        // 17. isEmpty()
+        System.out.println("isEmpty()");
+        System.out.println(obj.isEmpty());
+    }
+}
+
+
+OUTPUT:
+
+5
+1 2 3 4 5
+[1, 2, 3, 4, 5]
+addElement(value)-->Enter Element to add: 
+6
+[1, 2, 3, 4, 5, 6]
+add(index,value)-->Enter Element index and value:
+1 2
+[1, 2, 2, 3, 4, 5, 6]
+get()-->Enter index to get a element
+4
+4
+firstElement()
+1
+lastElement()
+6
+set(index,value)-->Enter index and value to set:
+0 3
+[3, 2, 2, 3, 4, 5, 6]
+remove()-->Enter index to remove an element:
+3
+[3, 2, 2, 4, 5, 6]
+removeElement()-->Enter Element to remove:
+5
+[3, 2, 2, 4, 6]
+removeElementAt()-->Enter index to remove a element:
+4
+[3, 2, 2, 4]
+contains()-->Enter Element to check present or not:
+2
+true
+size()
+4
+capacity()-->
+10
+indexOf()-->Enter Element to find the index:
+3
+0
+lastIndexOf()-->Enter Element to find the last index:
+2
+2
+clear()
+[]
+isEmpty()
+true
+
+
+STACK ALL FUNCTIONS:
+
