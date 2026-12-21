@@ -505,19 +505,19 @@ public class Main
 
 OUTPUT:
 5
-10 20 30 40 50  ->add()
-[10, 20, 30, 40, 50]     ->LINKRD LIST
-[5, 10, 20, 30, 40, 50]  -> ADD FIRST
-[5, 10, 20, 30, 40, 50, 100]  -> ADD LAST
-10 ->get()
-5 ->getFirst()
-100  ->getLast()
-[5, 10, 30, 40, 50, 100] ->remove()
-[10, 30, 40, 50, 100]  ->removeFirst()
-[10, 30, 40, 50]  ->removeLast()
-false   ->contains()
-4  ->size()
-[10, 20, 30, 400]
-[]  ->clear()
-true  ->isEmpty()
+10 20 30 40 50                            ->add()
+[10, 20, 30, 40, 50]                      ->LINKRD LIST
+[5, 10, 20, 30, 40, 50]                    -> ADD FIRST
+[5, 10, 20, 30, 40, 50, 100]               -> ADD LAST
+10                                          ->get()
+5                                       ->getFirst()
+100                               ->getLast()
+[5, 10, 30, 40, 50, 100]           ->remove()
+[10, 30, 40, 50, 100]             ->removeFirst()
+[10, 30, 40, 50]                 ->removeLast()
+false                         ->contains()
+4                           ->size()
+[10, 20, 30, 400]            ->set()
+[]                         ->clear()
+true                       ->isEmpty()
 
