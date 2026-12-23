@@ -931,9 +931,8 @@ true
 
 after clearing:
 []
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ARRAYDEQUE
-==================
 
 ArrayDeque is a class in Java.
 It is used to store elements from both ends.
@@ -941,17 +940,11 @@ It allows insertion and deletion at both ends.
 It does not allow null elements.
 It can be used as a Queue and Stack.
 
-IMPORT:
--------
-import java.util.*;
-
 CREATE ARRAYDEQUE:
-------------------
 ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
 
 
 1. add()
---------
 Adds an element at the end.
 
 Syntax:
@@ -979,7 +972,6 @@ Output:
 
 
 2. addFirst()
--------------
 Adds an element at the beginning.
 
 Syntax:
@@ -1006,7 +998,6 @@ Output:
 
 
 3. addLast()
-------------
 Adds an element at the end.
 
 Syntax:
@@ -1033,7 +1024,6 @@ Output:
 
 
 4. offer()
-----------
 Adds an element at the end.
 
 Syntax:
@@ -1060,7 +1050,6 @@ Output:
 
 
 5. offerFirst()
----------------
 Adds an element at the beginning.
 
 Syntax:
@@ -1087,7 +1076,6 @@ Output:
 
 
 6. offerLast()
---------------
 Adds an element at the end.
 
 Syntax:
@@ -1114,7 +1102,6 @@ Output:
 
 
 7. getFirst()
--------------
 Returns the first element.
 
 Syntax:
@@ -1141,7 +1128,6 @@ Output:
 
 
 8. getLast()
-------------
 Returns the last element.
 
 Syntax:
@@ -1168,7 +1154,6 @@ Output:
 
 
 9. peek()
----------
 Returns the first element without removing it.
 
 Syntax:
@@ -1197,7 +1182,6 @@ Output:
 
 
 10. peekFirst()
----------------
 Returns the first element without removing it.
 
 Syntax:
@@ -1224,7 +1208,6 @@ Output:
 
 
 11. peekLast()
---------------
 Returns the last element without removing it.
 
 Syntax:
@@ -1251,7 +1234,6 @@ Output:
 
 
 12. remove()
-------------
 Removes and returns the first element.
 
 Syntax:
@@ -1280,7 +1262,6 @@ Output:
 
 
 13. removeFirst()
------------------
 Removes the first element.
 
 Syntax:
@@ -1309,7 +1290,6 @@ Output:
 
 
 14. removeLast()
-----------------
 Removes the last element.
 
 Syntax:
@@ -1338,7 +1318,6 @@ Output:
 
 
 15. poll()
-----------
 Removes and returns the first element.
 Returns null if the deque is empty.
 
@@ -1368,7 +1347,6 @@ Output:
 
 
 16. pollFirst()
----------------
 Removes and returns the first element.
 
 Syntax:
@@ -1397,7 +1375,6 @@ Output:
 
 
 17. pollLast()
---------------
 Removes and returns the last element.
 
 Syntax:
@@ -1426,7 +1403,6 @@ Output:
 
 
 18. contains()
---------------
 Checks whether an element exists or not.
 
 Syntax:
@@ -1453,7 +1429,6 @@ true
 
 
 19. size()
-----------
 Returns the total number of elements.
 
 Syntax:
@@ -1480,7 +1455,6 @@ Output:
 
 
 20. clear()
------------
 Removes all elements.
 
 Syntax:
@@ -1509,7 +1483,6 @@ Output:
 
 
 21. isEmpty()
--------------
 Checks whether the deque is empty.
 
 Syntax:
@@ -1532,7 +1505,6 @@ true
 
 
 22. push()
-----------
 Adds an element at the beginning.
 Used as a Stack operation.
 
@@ -1560,7 +1532,6 @@ Output:
 
 
 23. pop()
----------
 Removes and returns the first element.
 Used as a Stack operation.
 
@@ -1588,10 +1559,9 @@ Output:
 30
 [20, 10]
 
-
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 PRIORITY QUEUE
 1. add()
---------
 Used to add elements to the PriorityQueue.
 
 Syntax:
@@ -1626,7 +1596,6 @@ Output:
 
 
 2. offer()
-----------
 Adds an element to the PriorityQueue.
 
 Syntax:
@@ -1653,7 +1622,6 @@ Output:
 
 
 3. peek()
----------
 Returns the highest-priority element without removing it.
 
 Syntax:
@@ -1680,7 +1648,6 @@ Output:
 
 
 4. element()
-------------
 Returns the highest-priority element.
 
 Syntax:
@@ -1707,7 +1674,6 @@ Output:
 
 
 5. poll()
----------
 Removes and returns the highest-priority element.
 Returns null if the queue is empty.
 
@@ -1737,7 +1703,6 @@ Output:
 
 
 6. remove()
------------
 Removes the highest-priority element.
 
 Syntax:
@@ -1766,7 +1731,6 @@ Output:
 
 
 7. contains()
---------------
 Checks whether an element exists or not.
 
 Syntax:
@@ -1793,7 +1757,6 @@ true
 
 
 8. size()
-----------
 Returns the total number of elements.
 
 Syntax:
@@ -1820,7 +1783,6 @@ Output:
 
 
 9. clear()
------------
 Removes all elements from the PriorityQueue.
 
 Syntax:
@@ -1849,7 +1811,6 @@ Output:
 
 
 10. isEmpty()
--------------
 Checks whether the PriorityQueue is empty.
 
 Syntax:
@@ -1872,7 +1833,6 @@ true
 
 
 11. remove(Object)
-------------------
 Removes a particular element.
 
 Syntax:
@@ -1901,7 +1861,6 @@ Output:
 
 
 12. comparator()
-----------------
 Returns the comparator used for ordering.
 Returns null when natural ordering is used.
 
@@ -1928,7 +1887,6 @@ null
 
 
 13. addAll()
-------------
 Adds all elements from another collection.
 
 Syntax:
@@ -1958,7 +1916,6 @@ Output:
 
 
 14. removeAll()
----------------
 Removes all matching elements from the queue.
 
 Syntax:
@@ -1991,7 +1948,6 @@ Output:
 
 
 15. retainAll()
----------------
 Keeps only the elements present in another collection.
 
 Syntax:
@@ -2024,7 +1980,6 @@ Output:
 
 
 16. iterator()
---------------
 Used to access elements one by one.
 
 Syntax:
@@ -2056,7 +2011,6 @@ Iteration order is not guaranteed to be sorted.
 
 
 17. toArray()
--------------
 Converts the PriorityQueue into an array.
 
 Syntax:
@@ -2085,7 +2039,6 @@ Output:
 
 
 18. Descending Order
---------------------
 Creates a PriorityQueue in descending order (Max Heap).
 
 Syntax:
