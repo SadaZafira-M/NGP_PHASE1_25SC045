@@ -1,1 +1,128 @@
-1.
+1.SUM OF ARRAY USING RECURSION
+
+import java.util.*;
+public class Main
+{
+    static int sum(int s,int a[]){
+        if(s<0)
+            return 0;
+        else
+            return a[s]+sum(s-1,a);
+    }
+	public static void main(String[] args) {
+		Scanner sc= new Scanner(System.in);
+		int s = sc.nextInt();
+		int a[]=new int[s];
+		for(int i=0;i<s;i++){
+		    a[i]=sc.nextInt();
+		}
+		int m=sum(s-1,a);
+		System.out.print(m);
+	}
+}
+
+OUTPUT:
+5
+1 2 3 4 5
+15
+
+2.MAXIMUM NUMBER IN AN ARRAY USING RECURSION
+
+import java.util.*;
+public class Main
+{
+    static int max(int s,int a[]){
+        if(s==1)
+        return a[0] ;
+        int res =max(s-1,a);
+        if(a[s-1]>res)
+        return a[s-1];
+        return res;
+    }
+	public static void main(String[] args) {
+		Scanner sc= new Scanner(System.in);
+		int s = sc.nextInt();
+		int a[]=new int[s];
+		for(int i=0;i<s;i++){
+		    a[i]=sc.nextInt();
+		}
+		int m=max(s,a);
+		System.out.print(m);
+	}
+}
+
+OUTPUT:
+4
+1 2 3 4
+4
+
+3.REVERSING AN ARRAY USING RECURSION
+
+import java.util.*;
+public class Main
+{
+    static int rev(int n,int s,int a[]) {
+        if(s>=n)
+        return n;
+        int temp=a[s];
+        a[s]=a[n];
+        a[n]=temp;
+        return rev(n-1,s+1,a);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[]=new int[n];
+		for(int i=0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		int s=0;
+		rev(n-1, s, a);
+        for(int i=0; i<n; i++)
+            System.out.print(a[i]+" ");
+	}
+}
+
+OUTPUT:
+5
+1 2 3 4 5
+5 4 3 2 1 
+
+4. TO COUNT CONSICUTIVE ZEROS
+
+import java.util.*;
+public class Main
+{
+    static int mcz(int a[],int n,int m,int fm){
+        if(n==a.length)
+        return fm;
+        if(a[n]==0)
+        m++;
+        else
+        m=0;
+        if(m>fm)
+        fm=m;
+        
+        return mcz(a,n+1,m,fm);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		for(int i=0;i<n;i++){
+		    a[i]=sc.nextInt();
+		}
+		int m=0;
+		int fm=0;
+		int g=mcz(a,0,m,fm);
+		System.out.print(g);
+		
+	}
+}
+
+OUTPUT:
+14
+1 1 0 0 0 1 0 0 0 1 0 0 0 0
+4
+
+5.REVERSE THE STRING USING RECURSION
